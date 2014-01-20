@@ -1,9 +1,12 @@
 ##API Specification
-API specification for the application config
+API specification of the application config
 
 ####Index
-1. Pages
-2. Modules 
+1. Authentication (OAuth)
+1. Applications
+2. Pages
+3. Modules
+4. Texts 
 
 #Response structure
 Each response consists of the **meta** object and the result array called **objects**.
@@ -20,4 +23,67 @@ Each response consists of the **meta** object and the result array called **obje
 		objects: {Array[Object]}
 	}
 
+In addition each object in **objects** provides an ID and a resource URI. 
+
+	{
+		"meta": {Object},
+		"objects": [{
+			"id": {Number},
+			...
+			"resourceUri": {String}
+		}]
+	}
+
+The **id** is a unique ID and the **resourceUri** is a unique uri of an object and can be used to get access to it. The uri is the full path to the resource whereby the id is part of a specific resource path.  
+
+**embed** parameter??? 
+
+#Authentication
+
+#Applications
+
 #Pages
+This resource gets all pages of a specific user and application.
+
+###Request URL
+> /pages/[id]/
+
+##Request parameter
+**embed**={String => *modules*}
+
+Embeds each page with its modules, so it isn't required to get the modules of a specific page separately. 
+
+> /pages/?embed=[field_name]
+> 
+> //for example:<br/>
+> /pages/?embed=modules
+
+
+**applications**={Array[Number]}
+
+Filter parameter to get just specific applications 
+
+> /pages/?application=[application_id]
+>
+> //for example:<br/>
+> /pages/?applications=0<br/>
+> /pages/?applications=0,1,n+1
+
+###Response definition:
+	{
+		"meta": {Object},
+		"objects": [{
+			"id": {Number},
+			"title": {String},
+			"uri": {String},
+			"modules": [{
+				"resourceUri": {String}
+			}],
+			"resourceUri": {String}
+		}]
+	} 
+
+###Response description
+- **title** -> Page title which can be displayed in a title bar
+- **uri** -> Navigation URI required by the navigator to navigate to a specific page
+- **modules** -> Array of each module used on a specific page

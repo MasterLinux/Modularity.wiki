@@ -1,1 +1,2 @@
-Welcome to the Build_Ya_App wiki!
+##Index:
+[RESTful-API documentation](/RESTful-API "RESTful API")
