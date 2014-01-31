@@ -74,7 +74,7 @@ For example:
 
 **applications**={Array[Number]}
 
-Filter parameter to get just specific applications, for example: 
+Filter parameter to get just the pages of specific applications, for example: 
 
 	GET [base_url]/pages/?applications=[application_id]
 
@@ -100,3 +100,35 @@ Filter parameter to get just specific applications, for example:
 - **title** -> Page title which can be displayed in a title bar
 - **uri** -> Navigation URI required by the navigator to navigate to a specific page
 - **modules** -> Array of each module of a specific page
+
+#Modules
+This resource gets all modules of a specific page.
+
+###Request URL
+> /modules/[id]/
+
+##Request parameter
+**pages**={Array[Number]}
+
+Filter parameter to get just modules of specific pages, for example: 
+
+	GET [base_url]/modules/?pages=[page_id]
+
+	//for example:
+	GET [base_url]/modules/?pages=0
+	GET [base_url]/modules/?pages=0,3
+
+###Response definition:
+	{
+		"meta": {Object},
+		"objects": [{
+			"id": {Number},
+			"name": {String},
+			"config": {Object},
+			"resourceUri": {String}
+		}]
+	} 
+
+###Response description
+- **name** -> Name of the module which follows a specific name convention "namespace:module_name" 
+- **config** -> The config of the specific module, for more details see the specific module docs
