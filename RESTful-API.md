@@ -1,6 +1,18 @@
-##API Specification
-API specification of the application config
+#API Specification
+This document contains each information about the API used in our framework. For more information how the framework works see ???
 
+##Config
+[Authentication (OAuth)](/MasterLinux/Build_Ya_App/wiki/RESTful-API-Config-Authentication "Authentication")<br/>
+[Applications](/MasterLinux/Build_Ya_App/wiki/RESTful-API-Config-Applications "Applications")<br/>
+[Pages](/MasterLinux/Build_Ya_App/wiki/RESTful-API-Config-Pages "Pages")<br/>
+[Fragment](/MasterLinux/Build_Ya_App/wiki/RESTful-API-Config-Fragment "Fragment")<br/>
+[Modules](/MasterLinux/Build_Ya_App/wiki/RESTful-API-Config-Modules "Modules")<br/>
+
+##Modules
+
+
+-- TODO create a page for each resource
+-------------------
 ####Documentation legend
 * Data type: **{ ... }**
 * Placeholder: **[ ... ]** 
@@ -47,60 +59,6 @@ The **id** is a unique ID and the **resourceUri** is a unique uri of an object a
 
 #Applications
 
-#Pages
-This resource gets all pages of a specific application.
-
-###Request URL
-> /pages/[id]/
-
-##Request parameter
-**embed**={Array[String]}
-
-Extends the response with all modules of the specific page, so it isn't required to get the modules of a specific page separately. 
-
-######Field names
-* modules
-* modules.[field_name]
-
-For example:
-
-	GET [base_url]/pages/?embed=[field_name]
- 
-	//embed with all modules of the page
-	GET [base_url]/pages/?embed=modules
-
-	//embed with all modules but with just the ID and the resource URI
-	GET [base_url]/pages/?embed=modules.id,modules.resourceUri
-
-
-**applications**={Array[Number]}
-
-Filter parameter to get just the pages of specific applications, for example: 
-
-	GET [base_url]/pages/?applications=[application_id]
-
-	//for example:
-	GET [base_url]/pages/?applications=0
-	GET [base_url]/pages/?applications=0,3
-
-###Response definition:
-	{
-		"meta": {Object},
-		"objects": [{
-			"id": {Number},
-			"title": {String},
-			"uri": {String},
-			"modules": [{
-				"resourceUri": {String}
-			}],
-			"resourceUri": {String}
-		}]
-	} 
-
-###Response description
-- **title** -> Page title which can be displayed in a title bar
-- **uri** -> Navigation URI required by the navigator to navigate to a specific page
-- **modules** -> Array of each module of a specific page
 
 #Modules
 This resource gets all modules of a specific page.
