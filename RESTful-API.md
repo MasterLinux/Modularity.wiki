@@ -9,6 +9,7 @@ API specification of the application config
 1. Authentication (OAuth)
 1. Applications
 2. Pages
+3. Fragment
 3. Modules
 4. Texts 
 
