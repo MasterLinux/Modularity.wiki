@@ -63,24 +63,24 @@ Extends the response with all modules of the specific page, so it isn't required
 
 For example:
 
-	GET [baseUrl]/pages/?embed=[field_name]
+	GET [base_url]/pages/?embed=[field_name]
  
 	//embed with all modules of the page
-	GET [baseUrl]/pages/?embed=modules
+	GET [base_url]/pages/?embed=modules
 
 	//embed with all modules but with just the ID and the resource URI
-	GET [baseUrl]/pages/?embed=modules.id,modules.resourceUri
+	GET [base_url]/pages/?embed=modules.id,modules.resourceUri
 
 
 **applications**={Array[Number]}
 
 Filter parameter to get just specific applications, for example: 
 
-	GET [baseUrl]/pages/?applications=[application_id]
+	GET [base_url]/pages/?applications=[application_id]
 
 	//for example:
-	GET [baseUrl]/pages/?applications=0
-	GET [baseUrl]/pages/?applications=0,3
+	GET [base_url]/pages/?applications=0
+	GET [base_url]/pages/?applications=0,3
 
 ###Response definition:
 	{
