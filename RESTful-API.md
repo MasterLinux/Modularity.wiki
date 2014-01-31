@@ -1,6 +1,10 @@
 ##API Specification
 API specification of the application config
 
+####Documentation legend
+* Data type: **{ ... }**
+* Placeholder: **[ ... ]** 
+
 ####Index
 1. Authentication (OAuth)
 1. Applications
@@ -43,31 +47,40 @@ The **id** is a unique ID and the **resourceUri** is a unique uri of an object a
 #Applications
 
 #Pages
-This resource gets all pages of a specific user and application.
+This resource gets all pages of a specific application.
 
 ###Request URL
 > /pages/[id]/
 
 ##Request parameter
-**embed**={String => *modules*}
+**embed**={Array[String]}
 
-Embeds each page with its modules, so it isn't required to get the modules of a specific page separately. 
+Extends the response with all modules of the specific page, so it isn't required to get the modules of a specific page separately. 
 
-> /pages/?embed=[field_name]
-> 
-> //for example:<br/>
-> /pages/?embed=modules
+######Field names
+* modules
+* modules.[field_name]
+
+For example:
+
+	GET [baseUrl]/pages/?embed=[field_name]
+ 
+	//embed with all modules of the page
+	GET [baseUrl]/pages/?embed=modules
+
+	//embed with all modules but with just the ID and the resource URI
+	GET [baseUrl]/pages/?embed=modules.id,modules.resourceUri
 
 
 **applications**={Array[Number]}
 
-Filter parameter to get just specific applications 
+Filter parameter to get just specific applications, for example: 
 
-> /pages/?application=[application_id]
->
-> //for example:<br/>
-> /pages/?applications=0<br/>
-> /pages/?applications=0,1,n+1
+	GET [baseUrl]/pages/?applications=[application_id]
+
+	//for example:
+	GET [baseUrl]/pages/?applications=0
+	GET [baseUrl]/pages/?applications=0,3
 
 ###Response definition:
 	{
@@ -86,4 +99,4 @@ Filter parameter to get just specific applications
 ###Response description
 - **title** -> Page title which can be displayed in a title bar
 - **uri** -> Navigation URI required by the navigator to navigate to a specific page
-- **modules** -> Array of each module used on a specific page
+- **modules** -> Array of each module of a specific page
