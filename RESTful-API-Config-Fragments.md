@@ -7,7 +7,7 @@ This resource gets all fragments of a specific page.
 ##Request parameter
 **embed**={Array[String]}
 
-Extends the response with all modules of the specific fragment, so it isn't required to get the modules of a specific fragment separately. 
+Embeds the response with the modules of the specific fragment, so it isn't required to get these modules separately. 
 
 ######Field names
 * modules
@@ -39,7 +39,7 @@ Filter parameter to get just fragments of specific pages, for example:
 		"meta": {Object},
 		"objects": [{
 			"id": {Number},
-			"fragment": {String},
+			"parent": {String},
 			"modules": [{
 				"resourceUri": {String}
 			}],
@@ -48,5 +48,5 @@ Filter parameter to get just fragments of specific pages, for example:
 	} 
 
 ##Response description
-- **fragment** -> ID of the parent fragment
+- **parent** -> The ID of the parent node (TODO)
 - **modules** -> Array of each module of a specific page

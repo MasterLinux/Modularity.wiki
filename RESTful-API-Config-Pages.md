@@ -7,7 +7,7 @@ This resource gets all pages of a specific application.
 ##Request parameter
 **embed**={Array[String]}
 
-Extends the response with all fragments of the specific page, so it isn't required to get these fragments separately. 
+Extends the response with the fragments of the specific page, so it isn't required to get these fragments separately. 
 
 ######Field names
 * fragments
