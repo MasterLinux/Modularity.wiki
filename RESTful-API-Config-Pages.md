@@ -40,7 +40,8 @@ Filter parameter to get just the pages of specific applications, for example:
 		"objects": [{
 			"id": {Number},
 			"uri": {String},
-			"title": {String},			
+			"title": {String},
+			"isDefault": {Boolean},			
 			"fragments": [{
 				"resourceUri": {String}
 			}],
@@ -51,4 +52,5 @@ Filter parameter to get just the pages of specific applications, for example:
 ##Response description
 - **title** -> Page title which can be displayed in a title bar
 - **uri** -> Navigation URI required by the navigator to navigate to a specific page
+- **isDefault** -> Flag which indicates whether the page is the home page
 - **fragments** -> Array of each fragment of a specific page
