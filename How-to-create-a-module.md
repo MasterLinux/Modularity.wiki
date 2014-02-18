@@ -1,6 +1,6 @@
 #Module
 
-##Life-Cycle
+##Life cycle
 A module consists of the following 5 states which represent the lifecycle of it. So when the module loader creates a module defined in the config it calls the **onInit** function which is used to preconfigure the module. This function is called once at app start and never again. 
 
 Whenever the user navigates to a specific page all modules in it will be created and the **onBeforeAdd** function is called. So you are able to prepare the module with the help of the navigation parameter in the given *NavigationEventArgs* parameter before the HTML template is added to the DOM tree.
