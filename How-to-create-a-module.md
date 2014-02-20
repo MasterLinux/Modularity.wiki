@@ -11,9 +11,9 @@ The **onBeforeRemove** function is called whenever the user leaves the page and 
 
 At the end the **onRemoved** function is invoked when the module is completely destroyed and removed from DOM.    
 
-	--------------------------------
-	| 1) onInit(InitEventArgs e)   |
-	--------------------------------
+	-------------------------------------------------
+	| 1) onInit(ModuleContext c, InitEventArgs e)   |
+	-------------------------------------------------
 	                |
 	                V
 	-----------------------------------------
@@ -21,9 +21,9 @@ At the end the **onRemoved** function is invoked when the module is completely d
 	-----------------------------------------
 	        |                           |
 	        V                           V
-	------------------        ------------------------------------------------  
-	| 3.2) onAdded() |   <--  | 3.1) onRequestCompleted(RequestEventArgs e)  |
-	------------------        ------------------------------------------------
+	------------------        ---------------------------------------------------------  
+	| 3.2) onAdded() |   <--  | 3.1) onRequestCompleted(RequestCompletedEventArgs e)  |
+	------------------        ---------------------------------------------------------
 	        |                           
 	        V                           
 	--------------------------------------------
@@ -34,3 +34,29 @@ At the end the **onRemoved** function is invoked when the module is completely d
 	------------------
 	| 5) onRemoved() |
 	------------------
+
+##Module API
+There are two ways to implement a module. Whereby the usage of an annotated module is preferred. So a handful of module annotations exist which are used to declare entry points for each existing event fired by a module.
+
+To mark a class as module the **@Module** annotation exists, which expects the name of the module as first parameter.
+
+	@Module("module_name")
+
+In addition each module requires an init function which is marked by the **@OnInit** annotation.
+
+	@OnInit
+
+So the minimal implementation of a module looks like the following example.
+
+	@Module("Button")
+	class ButtonModule {
+		
+		@OnInit
+		void initButton(ModuleContext context, InitEventArgs args) {
+			//initialize button
+		}	
+	}
+
+//TODO add description of all annotations
+
+##Module context
