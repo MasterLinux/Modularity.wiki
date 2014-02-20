@@ -60,3 +60,8 @@ So the minimal implementation of a module looks like the following example.
 //TODO add description of all annotations
 
 ##Module context
+* get page
+	* get navigation parameter
+	* get page info, like page title
+* used to communicate with other modules (Connect/Broadcast)
+* used to start requests? 
