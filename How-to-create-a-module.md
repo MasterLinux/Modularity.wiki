@@ -16,9 +16,9 @@ At the end the **onRemoved** function is invoked when the module is completely d
 	-------------------------------------------------
 	                |
 	                V
-	-----------------------------------------
-	| 2) onBeforeAdd(NavigationEventArgs e) |
-	-----------------------------------------
+	--------------------
+	| 2) onBeforeAdd() |
+	--------------------
 	        |                           |
 	        V                           V
 	------------------        ---------------------------------------------------------  
@@ -26,9 +26,9 @@ At the end the **onRemoved** function is invoked when the module is completely d
 	------------------        ---------------------------------------------------------
 	        |                           
 	        V                           
-	--------------------------------------------
-	| 4) onBeforeRemove(NavigationEventArgs e) |
-	--------------------------------------------
+	-----------------------
+	| 4) onBeforeRemove() |
+	-----------------------
 	        |
 	        V
 	------------------
@@ -38,9 +38,9 @@ At the end the **onRemoved** function is invoked when the module is completely d
 ##Module API
 There are two ways to implement a module. Whereby the usage of an annotated module is preferred. So a handful of module annotations exist which are used to declare entry points for each existing event fired by a module.
 
-To mark a class as module the **@Module** annotation exists, which expects the name of the module as first parameter.
+To mark a class as module the **@Module** annotation exists, which expects the version number of the module as first parameter with the following pattern "{int}.{int}.{int}" like "1.3.37".
 
-	@Module("module_name")
+	@Module("1.0.0")
 
 In addition each module requires an init function which is marked by the **@OnInit** annotation.
 
