@@ -36,9 +36,9 @@ At the end the **onRemoved** function is invoked when the module is completely d
 	------------------
 
 ##Module API
-There are two ways to implement a module. Whereby the usage of an annotated module is preferred. So a handful of module annotations exist which are used to declare entry points for each existing event fired by a module.
+There are two ways to implement a module. Whereas the usage of an annotated module is preferred. So a handful of module annotations exist which are used to declare entry points for each existing event fired by a module.
 
-To mark a class as module the **@Module** annotation exists, which expects the version number of the module as first parameter with the following pattern `"{int}.{int}.{int}{a|b}?"` like `"1.3.37"` or `0.8.15b`.
+To mark a class as module the **@Module** annotation exists, which expects the version number of the module as first parameter with the following pattern `"{int}.{int}.{int}{a|b}?"` like `"1.3.37"` or `0.8.15b`. The *a* and *b* character at the end of the version stands for alpha (a) and beta (b), whereas this character is optional.
 
 	@Module("1.0.0")
 
