@@ -56,7 +56,7 @@ In addition each module requires an init function which is marked by the **@OnIn
 
 So the minimal implementation of a module looks like the following example.
 
-	@Module("Button")
+	@Module("1.0.0")
 	class ButtonModule {
 		
 		@OnInit
