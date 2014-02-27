@@ -1,3 +1,3 @@
-## Company Title Examples
+## Title Examples
 
 * aPuerto
