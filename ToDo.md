@@ -7,6 +7,7 @@
 1. Anlagen
 1. Sachmittel
 1. Sprints
+1. Change Logs
 1. Firma
 1. Vorbereitung
 1. Realisierung
