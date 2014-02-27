@@ -7,4 +7,4 @@
 ###Stuff
 [ToDo](/MasterLinux/Build_Ya_App/wiki/ToDo)
 
-[Company Data](MasterLinux/Build_Ya_App/wiki/_new?wiki[name]=Company%20Data)
+[Company Data](/MasterLinux/Build_Ya_App/wiki/_new?wiki[name]=Company%20Data)
