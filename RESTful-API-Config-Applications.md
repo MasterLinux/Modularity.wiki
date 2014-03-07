@@ -29,13 +29,12 @@ For example:
 		"objects": [{
 			"id": {Number},
 			"name": {String},
+			"version": {String},
+			"author": {String},
 			"texts": [{
 				"resourceUri": {String}
 			}],	
 			"pages": [{
-				"resourceUri": {String}
-			}],
-			"menus": [{
 				"resourceUri": {String}
 			}],
 			"tasks": [{
@@ -47,7 +46,8 @@ For example:
 
 ##Response description
 - **name** -> Name of the application
+- **version** -> Version number of the application
+- **author** -> Name of the application author
 - **texts** -> Array of each text used in the application
 - **pages** -> Array of each page of the specific application
-- **menus** -> Array of each menu of the specific application
 - **tasks** -> Array of each background task of the specific application
