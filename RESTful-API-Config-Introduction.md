@@ -50,19 +50,27 @@ GET [base_url]/[path]/[resource]/?embed=[embed_query]
 The value of the embed parameter is a query in the following format.
 
 ```ANTLR
-query: resource parameterList? ('.' resource parameterList?)*;
+query
+    : resource parameterList? ('.' resource parameterList?)*
+    ;
 
-parameterList: '(' filter '_' value (',' filter '_' value)* ')';
+parameterList
+    : '(' filter '_' value (',' filter '_' value)* ')'
+    ;
 
-resource: 'pages'
-        | 'fragments'
-        | ...
-        ;
+resource
+    : 'pages'
+    | 'fragments'
+    | ...
+    ;
 
-filter: 'offset'
-      | 'limit';
+filter
+    : 'offset'
+    | 'limit';
 
-value: [a-zA-Z0-9]+;
+value
+    : [a-zA-Z0-9]+
+    ;
 ```
 
 So a query will look like:
