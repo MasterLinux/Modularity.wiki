@@ -62,15 +62,15 @@ parameterList
     : '(' filter '_' value (',' filter '_' value)* ')'
     ;
 
-field
-    : 'title'
-    | 'uri'
-    | ...
-    ;
-
 resource
     : 'pages'
     | 'fragments'
+    | ...
+    ;
+
+field
+    : 'title'
+    | 'uri'
     | ...
     ;
 
@@ -85,9 +85,46 @@ value
     ;
 ```
 
-So a query will look like:
+The following example shows how to embed an application with max 12 pages where just the page title and its URI is requested. In addition each embedded page contains all its fragments.
 
 ```
-pages[title,uri](offset_1,limit_10).fragments
+pages[title,uri](offset_0,limit_12).fragments
+```
+
+As you can see a query contains reserved special characters so it is required to encode it. Now you get the following response.
+
+```JSON
+{
+    "meta": {
+        "previous": null,
+        "next": null,
+        "offset: 0,
+        "limit": 20,
+        ...
+    },
+    "objects": [{
+        "id": 0,
+        "title": "Example app",
+        ... //all application info
+        "pages": {
+           "meta": {
+               "previous": null,
+               "next": null,
+               "offset: 0,
+               "limit": 12,
+               ...
+           },
+           objects: [{
+               "id": 0,
+               "title": "Home",
+               "uri": "home",
+               "fragments": {
+               }
+               "resourceUri": "..."
+           }, ... ]
+        }
+        "resourceUri": "applications/0..."
+    }]
+}
 ```
  
