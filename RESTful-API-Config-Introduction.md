@@ -18,7 +18,7 @@ Each response consists of the **meta** object and the result array called **obje
 			"next": {String|null},
 			"previous": {String|null}
 		},
-		objects: {Array[Object]}
+		"objects": {Array[Object]}
 	}
 ```
 
