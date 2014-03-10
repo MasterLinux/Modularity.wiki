@@ -4,6 +4,6 @@
 
 ## SASS
 * Own mixins with underscore, TitleCase and CamelCase, for better find
-`@mixin _FontSize() {}`
+`@include _FontSize();`
 * All other mixins are automatic LowerCase
-`@include background()`
+`@include background();`
