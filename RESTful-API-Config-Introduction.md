@@ -91,11 +91,15 @@ The following example shows how to embed an application with max 12 pages where 
 pages[title,uri](offset_0,limit_12).fragments
 ```
 
-As you can see a query contains reserved special characters so it is required to encode it. Now you get the following response.
+As you can see a query contains reserved special characters so it is required to encode it.
+
+```
+GET [base_url]/config/applications/0?embed=pages[title,uri](offset_0,limit_12).fragments
+```
+
+Now you get the following response.
 
 ```JSON
-GET [base_url]/config/applications/0?embed=pages[title,uri](offset_0,limit_12).fragments
-
 {
     "meta": {
         "previous": null,
