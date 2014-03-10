@@ -47,7 +47,7 @@ The **embed** parameter is used to embed a response with resources which are in 
 GET [base_url]/[path]/[resource]/?embed=[embed_query]
 ```
 
-The value of the embed parameter is a query in the following format.
+The value of the embed parameter is a query in the following format. This antlr grammar is a simplified version but should explain how a query looks like.
 
 ```ANTLR
 query
@@ -66,7 +66,9 @@ resource
 
 filter
     : 'offset'
-    | 'limit';
+    | 'limit'
+    | ...
+    ;
 
 value
     : [a-zA-Z0-9]+
