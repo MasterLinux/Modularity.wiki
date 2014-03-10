@@ -6,7 +6,8 @@ This resource gets all applications of a specific user
 
 ##Request parameter
 **embed**=[embed_query]
-see [embed parameter](/MasterLinux/Build_Ya_App/wiki/RESTful-API-Config-Introduction "embed parameter")
+
+see [Introduction#embed](/MasterLinux/Build_Ya_App/wiki/RESTful-API-Config-Introduction "Introduction")
 
 ##Response definition:
 ```JSON
@@ -30,7 +31,7 @@ see [embed parameter](/MasterLinux/Build_Ya_App/wiki/RESTful-API-Config-Introduc
 - **version** -> Version number of the application
 - **author** -> Name of the application author
 
-####Embed fields
+####embedded fields
 - **texts** -> Array of each text used in the application
 - **pages** -> Array of each page of the specific application
 - **tasks** -> Array of each background task of the specific application
