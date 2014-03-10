@@ -55,11 +55,11 @@ query
     ;
 
 fieldList
-    : '-' field (',' field)*
+    : '[' field (',' field)* ']'
     ;
 
 parameterList
-    : '~' filter '_' value (',' filter '_' value)*
+    : '(' filter '_' value (',' filter '_' value)* ')'
     ;
 
 field
@@ -88,6 +88,6 @@ value
 So a query will look like:
 
 ```
-?embed=pages-title,uri~offset_1,limit_10.fragments
+pages[title,uri](offset_1,limit_10).fragments
 ```
  
