@@ -5,10 +5,6 @@ This resource gets all pages of a specific application.
 > GET /config/pages/[id]/
 
 ##Request parameter
-**embed**=[embed_query]
-
-see [Introduction#embed](/MasterLinux/Build_Ya_App/wiki/RESTful-API-Config-Introduction "Introduction")
-
 **applications**={Array[Number]}
 
 Filter parameter to get just the pages of specific applications, for example: 
