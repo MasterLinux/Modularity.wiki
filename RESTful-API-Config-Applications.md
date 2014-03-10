@@ -18,6 +18,7 @@ see [Introduction#embed](/MasterLinux/Build_Ya_App/wiki/RESTful-API-Config-Intro
 		"name": {String},
 		"version": {String},
 		"author": {String},
+                "defaultPage": {String}, 
 		"texts": {Object|null}, 	
 		"pages": {Object|null},
 		"tasks": {Object|null}, 
@@ -30,6 +31,7 @@ see [Introduction#embed](/MasterLinux/Build_Ya_App/wiki/RESTful-API-Config-Intro
 - **name** -> Name of the application
 - **version** -> Version number of the application
 - **author** -> Name of the application author
+- **defaultPage** -> Uri of the home page
 
 ####embedded fields
 - **texts** -> Texts used in the application
