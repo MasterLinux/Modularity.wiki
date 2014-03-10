@@ -49,7 +49,7 @@ GET [base_url]/[path]/[resource]/?embed=[embed_query]
 
 The value of the embed parameter is a query in the following format.
 
-```ANTLR4
+```ANTLR
 query: resource parameterList? ('.' resource parameterList?)*;
 
 parameterList: '(' filter '_' value (',' filter '_' value)* ')';
@@ -63,6 +63,11 @@ filter: 'offset'
       | 'limit';
 
 value: [a-zA-Z0-9]+;
+```
 
+So a query will look like:
+
+```
+?embed=pages(offset_1,limit_10).fragments
 ```
  
