@@ -100,28 +100,30 @@ As you can see a query contains reserved special characters so it is required to
         "next": null,
         "offset: 0,
         "limit": 20,
-        ...
+        "...": "..." //and so on
     },
     "objects": [{
         "id": 0,
-        "title": "Example app",
-        ... //all application info
+        "title": "Example application title",
+        "...": "..." //and so on
         "pages": {
            "meta": {
                "previous": null,
                "next": null,
                "offset: 0,
                "limit": 12,
-               ...
+               "...": "..." //and so on
            },
            objects: [{
                "id": 0,
                "title": "Home",
                "uri": "home",
                "fragments": {
+                   "meta": {},
+                   "objects": []
                }
                "resourceUri": "..."
-           }, ... ]
+           }]
         }
         "resourceUri": "applications/0..."
     }]
