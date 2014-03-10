@@ -1,8 +1,5 @@
 ### Title
-(nur freie URL's)
-
-* aPuerto.eu (lateinisch "von Kindheit an")
-* manibus.eu (lateinisch "Palme")
+* aPuerto.com (lateinisch "von Kindheit an")
 
 ### Product Title
-* publish
+* publicize.eu
