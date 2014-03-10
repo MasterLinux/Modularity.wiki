@@ -25,8 +25,7 @@ Filter parameter to get just the pages of specific applications, for example:
 		"objects": [{
 			"id": {Number},
 			"uri": {String},
-			"title": {String},
-			"isDefault": {Boolean},			
+			"title": {String},		
 			"fragments": {Object|null},
 			"resourceUri": {String}
 		}]
