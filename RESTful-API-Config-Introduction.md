@@ -98,34 +98,31 @@ As you can see a query contains reserved special characters so it is required to
     "meta": {
         "previous": null,
         "next": null,
-        "offset: 0,
-        "limit": 20,
-        "...": "..." //and so on
+        "offset": 0,
+        "limit": 20        
     },
     "objects": [{
         "id": 0,
         "title": "Example application title",
-        "...": "..." //and so on
         "pages": {
            "meta": {
                "previous": null,
                "next": null,
-               "offset: 0,
-               "limit": 12,
-               "...": "..." //and so on
+               "offset": 0,
+               "limit": 12
            },
-           objects: [{
+           "objects": [{
                "id": 0,
                "title": "Home",
                "uri": "home",
                "fragments": {
                    "meta": {},
                    "objects": []
-               }
+               },
                "resourceUri": "..."
            }]
-        }
-        "resourceUri": "applications/0..."
+        },
+        "resourceUri": "..."
     }]
 }
 ```
