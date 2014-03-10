@@ -2,7 +2,7 @@
 This resource gets all pages of a specific application.
 
 ###Request URL
-> GET /config/pages/[id]/
+> GET [base_url]/config/pages/[id]/
 
 ##Request parameter
 **applications**={Array[Number]}
