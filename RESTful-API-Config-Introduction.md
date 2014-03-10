@@ -37,8 +37,22 @@ In addition each object in **objects** provides an ID and a resource URI.
 
 The **id** is a unique ID and the **resourceUri** is a unique uri of an object and can be used to get access to it. The uri is the full path to the resource whereby the id is part of a specific resource path.  
 
-##Default query/filter parameter
+##Default parameter for querying and filtering
 The following list of query parameter are available for each request and are useful to filter the result set of the response.
+
+###limit
+The **limit** parameter is used to set the maximum number of objects in the result-set. 
+
+```
+GET [base_url]/[path]/[resource]/?limit={Number}
+```
+
+###offset
+The **offset** parameter is used to get the results of a specific page. It starts at 0. 
+
+```
+GET [base_url]/[path]/[resource]/?offset={Number}
+```
 
 ###embed
 The **embed** parameter is used to embed a response with resources which are in relationship to a specific resource. So you are able to embed the *fragment* resource with all related *module*s.
