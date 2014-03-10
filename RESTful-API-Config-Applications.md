@@ -2,7 +2,7 @@
 This resource gets all applications of a specific user
 
 ###Request URL
-> [base_url]/config/applications/[id]/
+> GET [base_url]/config/applications/[id]/
 
 ##Request parameter
 **embed**=[embed_query]
