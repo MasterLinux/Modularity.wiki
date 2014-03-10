@@ -51,11 +51,21 @@ The value of the embed parameter is a query in the following format. The followi
 
 ```ANTLR
 query
-    : resource parameterList? ('.' resource parameterList?)*
+    : resource fieldList? parameterList? ('.' resource fieldList? parameterList?)*
+    ;
+
+fieldList
+    : '-' field (',' field)*
     ;
 
 parameterList
-    : '(' filter '_' value (',' filter '_' value)* ')'
+    : '~' filter '_' value (',' filter '_' value)*
+    ;
+
+field
+    : 'title'
+    | 'uri'
+    | ...
     ;
 
 resource
@@ -78,6 +88,6 @@ value
 So a query will look like:
 
 ```
-?embed=pages(offset_1,limit_10).fragments
+?embed=pages-title,uri~offset_1,limit_10.fragments
 ```
  
