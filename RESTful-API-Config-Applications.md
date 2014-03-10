@@ -31,38 +31,39 @@ For example:
 	GET [base_url]/applications/?embed=pages.id,pages.resourceUri
 
 ##Response definition:
-	{
-		"meta": {Object},
-		"objects": [{
-			"id": {Number},
-			"name": {String},
-			"version": {String},
-			"author": {String},
-			"texts": {
-				"meta": {Object}, 
-				"objects": [{
-					"id": {Number},
-					"resourceUri": {String}
-				}]
-			},	
-			"pages": {
-				"meta": {Object}, 
-				"objects": [{
-					"id": {Number},
-					"resourceUri": {String}
-				}]
-			},
-			"tasks": {
-				"meta": {Object}, 
-				"objects": [{
-					"id": {Number},
-					"resourceUri": {String}
-				}]
-			},		
-			"resourceUri": {String}
-		}]
-	} 
-
+```JSON
+{
+	"meta": {Object},
+	"objects": [{
+		"id": {Number},
+		"name": {String},
+		"version": {String},
+		"author": {String},
+		"texts": {
+			"meta": {Object}, 
+			"objects": [{
+				"id": {Number},
+				"resourceUri": {String}
+			}]
+		},	
+		"pages": {
+			"meta": {Object}, 
+			"objects": [{
+				"id": {Number},
+				"resourceUri": {String}
+			}]
+		},
+		"tasks": {
+			"meta": {Object}, 
+			"objects": [{
+				"id": {Number},
+				"resourceUri": {String}
+			}]
+		},		
+		"resourceUri": {String}
+	}]
+} 
+```
 ##Response description
 - **name** -> Name of the application
 - **version** -> Version number of the application
