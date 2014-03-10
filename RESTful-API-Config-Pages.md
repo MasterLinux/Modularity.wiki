@@ -2,7 +2,7 @@
 This resource gets all pages of a specific application.
 
 ###Request URL
-> GET /pages/[id]/
+> GET /config/pages/[id]/
 
 ##Request parameter
 **embed**=[embed_query]
@@ -13,11 +13,11 @@ see [Introduction#embed](/MasterLinux/Build_Ya_App/wiki/RESTful-API-Config-Intro
 
 Filter parameter to get just the pages of specific applications, for example: 
 
-	GET [base_url]/pages/?applications=[application_id]
+	GET [base_url]/config/pages/?applications=[application_id]
 
 	//for example:
-	GET [base_url]/pages/?applications=0
-	GET [base_url]/pages/?applications=0,3
+	GET [base_url]/config/pages/?applications=0
+	GET [base_url]/config/pages/?applications=0,3
 
 ##Response definition:
 ```JSON
