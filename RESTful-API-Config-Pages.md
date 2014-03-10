@@ -2,27 +2,12 @@
 This resource gets all pages of a specific application.
 
 ###Request URL
-> /pages/[id]/
+> GET /pages/[id]/
 
 ##Request parameter
-**embed**={Array[String]}
+**embed**=[embed_query]
 
-Extends the response with the fragments of the specific page, so it isn't required to get these fragments separately. 
-
-######Field names
-* fragments
-* fragments.[field_name]
-
-For example:
-
-	GET [base_url]/pages/?embed=[field_name]
- 
-	//embed with all fragments of the page
-	GET [base_url]/pages/?embed=fragments
-
-	//embed with all fragments but with just the ID and the resource URI
-	GET [base_url]/pages/?embed=fragments.id,fragments.resourceUri
-
+see [Introduction#embed](/MasterLinux/Build_Ya_App/wiki/RESTful-API-Config-Introduction "Introduction")
 
 **applications**={Array[Number]}
 
@@ -42,9 +27,7 @@ Filter parameter to get just the pages of specific applications, for example:
 			"uri": {String},
 			"title": {String},
 			"isDefault": {Boolean},			
-			"fragments": [{
-				"resourceUri": {String}
-			}],
+			"fragments": {Object|null},
 			"resourceUri": {String}
 		}]
 	} 
@@ -53,4 +36,6 @@ Filter parameter to get just the pages of specific applications, for example:
 - **title** -> Page title which can be displayed in a title bar
 - **uri** -> Navigation URI required by the navigator to navigate to a specific page
 - **isDefault** -> Flag which indicates whether the page is the home page
-- **fragments** -> Array of each fragment of a specific page
+
+####embedded fields
+- **fragments** -> Fragments of a specific page, see [fragments docs](/MasterLinux/Build_Ya_App/wiki/RESTful-API-Config-Fragments "fragment docs")
