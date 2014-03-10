@@ -64,6 +64,7 @@ For example:
 	}]
 } 
 ```
+
 ##Response description
 - **name** -> Name of the application
 - **version** -> Version number of the application
