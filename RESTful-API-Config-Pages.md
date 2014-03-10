@@ -20,16 +20,18 @@ Filter parameter to get just the pages of specific applications, for example:
 	GET [base_url]/pages/?applications=0,3
 
 ##Response definition:
-	{
-		"meta": {Object},
-		"objects": [{
-			"id": {Number},
-			"uri": {String},
-			"title": {String},		
-			"fragments": {Object|null},
-			"resourceUri": {String}
-		}]
-	} 
+```JSON
+{
+	"meta": {Object},
+	"objects": [{
+		"id": {Number},
+		"uri": {String},
+		"title": {String},		
+		"fragments": {Object|null},
+		"resourceUri": {String}
+	}]
+} 
+```
 
 ##Response description
 - **title** -> Page title which can be displayed in a title bar
