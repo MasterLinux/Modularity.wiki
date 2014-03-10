@@ -32,6 +32,6 @@ see [Introduction#embed](/MasterLinux/Build_Ya_App/wiki/RESTful-API-Config-Intro
 - **author** -> Name of the application author
 
 ####embedded fields
-- **texts** -> Array of each text used in the application
-- **pages** -> Array of each page of the specific application
-- **tasks** -> Array of each background task of the specific application
+- **texts** -> Texts used in the application
+- **pages** -> Pages of the specific application
+- **tasks** -> Background tasks of the specific application
