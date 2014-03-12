@@ -1,8 +1,8 @@
 ##Buttons
 ####Types
-* Accept -> Default button
-* Alert -> Red button for critical actions
-* Warning -> Yellow button for not so critical actions ;)
+* ***Accept*** -> Default button
+* ***Alert*** -> Red button for critical actions
+* ***Warning*** -> Yellow button for not so critical actions ;)
 
 ####Attributes
 * ***title*** -> {String} Title of the button
