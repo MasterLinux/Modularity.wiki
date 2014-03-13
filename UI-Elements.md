@@ -1,6 +1,6 @@
-##Buttons
+## Buttons
 
-####Attributes
+#### Attributes
 * ***title*** -> {String} Title of the button
 * ***type*** -> {String} Type and style class of the button (default: "Accept") ["Accept", "Alert", "Warning"]
 * ***isEnabled*** -> {Boolean} Flag which indicates whether the button is enabled or disabled [default: true]
