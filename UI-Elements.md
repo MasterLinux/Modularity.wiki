@@ -20,8 +20,8 @@
 
 ## All Attributes
 
-title -> {String}
-type -> {String}
-isEnabled -> {Boolean}
-icon -> {String}
-onClick -> {OnClickHandler(Event e)}
+* title -> {String} (Button)
+* type -> {String} (Button)
+* isEnabled -> {Boolean} (Button)
+* icon -> {String} (Button)
+* onClick -> {OnClickHandler(Event e)} (Button)
