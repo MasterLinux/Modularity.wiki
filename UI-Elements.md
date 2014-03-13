@@ -1,5 +1,5 @@
 * Businesscard
-* [Button](https://github.com/MasterLinux/Build_Ya_App/wiki/Button)
+* [Button](Button)
 * Checkbox
 * Datepicker
 * Fieldset
