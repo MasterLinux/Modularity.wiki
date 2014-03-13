@@ -1,3 +1,4 @@
+[BACK ...](UI-Elements)
 #### Attributes
 * ***title*** -> {String} Title of the button
 * ***type*** -> {String} Type and style class of the button (default: "Accept") ["Accept", "Alert", "Warning"]
@@ -9,3 +10,4 @@
 <!-- produce an alert button with icon -->
 <publicize-button icon="/img/trash.png" type="Alert" title="Delete all data!" />
 ```
+[BACK ...](UI-Elements)
