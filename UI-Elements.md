@@ -17,3 +17,11 @@
 * Table
 * Textarea
 * Toggle Button
+
+## All Attributes
+
+title -> {String}
+type -> {String}
+isEnabled -> {Boolean}
+icon -> {String}
+onClick -> {OnClickHandler(Event e)}
