@@ -19,7 +19,6 @@
 * Toggle Button
 
 ## All Attributes
-
 * title -> {String} (Button)
 * type -> {String} (Button)
 * isEnabled -> {Boolean} (Button)
