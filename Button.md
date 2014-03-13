@@ -1,5 +1,3 @@
-## Buttons
-
 #### Attributes
 * ***title*** -> {String} Title of the button
 * ***type*** -> {String} Type and style class of the button (default: "Accept") ["Accept", "Alert", "Warning"]
