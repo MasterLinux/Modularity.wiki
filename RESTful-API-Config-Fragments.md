@@ -2,37 +2,20 @@
 This resource gets all fragments of a specific page.
 
 ###Request URL
-> /fragments/[id]/
+> [base_url]/config/fragments/[id]/
 
 ##Request parameter
-**embed**={Array[String]}
-
-Embeds the response with the modules of the specific fragment, so it isn't required to get these modules separately. 
-
-######Field names
-* modules
-* modules.[field_name]
-
-For example:
-
-	GET [base_url]/fragments/?embed=[field_name]
- 
-	//embed with all modules of the fragment
-	GET [base_url]/fragments/?embed=modules
-
-	//embed with all modules but with just the ID and the resource URI
-	GET [base_url]/fragments/?embed=modules.id,modules.resourceUri
-
-
 **pages**={Array[Number]}
 
 Filter parameter to get just fragments of specific pages, for example: 
 
-	GET [base_url]/fragments/?pages=[page_id]
+```
+GET [base_url]/fragments/?pages=[page_id]
 
-	//for example:
-	GET [base_url]/fragments/?pages=0
-	GET [base_url]/fragments/?pages=0,3
+//for example:
+GET [base_url]/fragments/?pages=0
+GET [base_url]/fragments/?pages=0,3
+```
 
 ##Response definition:
 ```JSON
@@ -48,5 +31,7 @@ Filter parameter to get just fragments of specific pages, for example:
 ```
 
 ##Response description
-- **parent** -> The ID of the parent node (TODO)
-- **modules** -> Array of each module of a specific page
+- **parent** -> The ID of the parent node (TODO: is there another solution?)
+
+####embedded fields
+- **modules** -> Modules of a specific fragment, see [modules docs](/MasterLinux/Build_Ya_App/wiki/RESTful-API-Config-Modules "modules docs")
