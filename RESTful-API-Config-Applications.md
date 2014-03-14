@@ -34,6 +34,6 @@ see [Introduction#embed](/MasterLinux/Build_Ya_App/wiki/RESTful-API-Config-Intro
 - **defaultPage** -> Uri of the home page
 
 ####embedded fields
-- **texts** -> Texts used in the application
+- **texts** -> Texts used in the application, see ???
 - **pages** -> Pages of the specific application, see [pages docs](/MasterLinux/Build_Ya_App/wiki/RESTful-API-Config-Pages "pages docs")
-- **tasks** -> Background tasks of the specific application
+- **tasks** -> Background tasks of the specific application, see ???
