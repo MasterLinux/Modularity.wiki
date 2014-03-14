@@ -35,17 +35,17 @@ Filter parameter to get just fragments of specific pages, for example:
 	GET [base_url]/fragments/?pages=0,3
 
 ##Response definition:
-	{
-		"meta": {Object},
-		"objects": [{
-			"id": {Number},
-			"parent": {String},
-			"modules": [{
-				"resourceUri": {String}
-			}],
-			"resourceUri": {String}
-		}]
-	} 
+```JSON
+{
+	"meta": {Object},
+	"objects": [{
+		"id": {Number},
+		"parent": {String},
+		"modules": {Object|null},
+		"resourceUri": {String}
+	}]
+} 
+```
 
 ##Response description
 - **parent** -> The ID of the parent node (TODO)
