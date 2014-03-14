@@ -2,7 +2,7 @@
 This resource gets all fragments of a specific page.
 
 ###Request URL
-> [base_url]/config/fragments/[id]/
+> GET [base_url]/config/fragments/[id]/
 
 ##Request parameter
 **pages**={Array[Number]}
