@@ -23,7 +23,7 @@ GET [base_url]/fragments/?pages=0,3
 	"meta": {Object},
 	"objects": [{
 		"id": {Number},
-		"title": {String|null}
+		"title": {String|null},
 		"parent": {String},
 		"modules": {Object|null},
 		"resourceUri": {String}
