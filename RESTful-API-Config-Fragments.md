@@ -32,6 +32,7 @@ GET [base_url]/fragments/?pages=0,3
 ```
 
 ##Response description
+- **title** -> An optional title which can be used for a navigation-bar inside a fragment
 - **parent** -> The ID of the parent node (TODO: is there another solution?)
 
 ####embedded fields
