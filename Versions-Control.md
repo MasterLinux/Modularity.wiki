@@ -20,5 +20,7 @@ Check every months if exists newer version
 
 ### SASS
 `sass -v`, `sudo gem update sass`
-* 2014-03-12 - Sass 3.3.2 (Maptastic Maple)
-* 2014-03-11 - Sass 3.3.1 (Maptastic Maple)
+[changelog](http://sass-lang.com/documentation/file.SASS_CHANGELOG.html)
+* 2014-03-14 - Sass 3.3.3 (Maptastic Maple)
+* 2014-03-11 - Sass 3.3.2 (Maptastic Maple)
+* 2014-03-10 - Sass 3.3.1 (Maptastic Maple)
