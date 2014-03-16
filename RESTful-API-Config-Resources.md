@@ -20,6 +20,5 @@
 - **isDefault** -> Flag which indicates whether the text resource is the default 
 - **languageCode** -> Language code of the texts, like "de" or "en"
 - **languageName** -> Language of the texts, like "Deutsch" or "English"
-- **texts** -> Array of each text
-- **texts.key** -> Key of a specific text
-- **texts.value** -> The specific text
+- **resource** -> Object which contains all resources of the application of a specific language
+- **resource.resource** -> Object which contains all texts of the application
