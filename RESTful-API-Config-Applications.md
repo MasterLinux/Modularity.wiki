@@ -19,7 +19,7 @@ see [Introduction#embed](/MasterLinux/Build_Ya_App/wiki/RESTful-API-Config-Intro
 		"version": {String},
 		"author": {String},
 		"startUri": {String}, 
-		"texts": {Object|null}, 	
+		"resources": {Object|null}, 	
 		"pages": {Object|null},
 		"tasks": {Object|null}, 
 		"resourceUri": {String}
@@ -34,6 +34,6 @@ see [Introduction#embed](/MasterLinux/Build_Ya_App/wiki/RESTful-API-Config-Intro
 - **startUri** -> Uri of the home page
 
 ####embedded fields
-- **texts** -> Texts used in the application, see ???
+- **resources** -> Texts and other resources used in the application, see [resources docs](/MasterLinux/Build_Ya_App/wiki/RESTful-API-Config-Resources "Resources")
 - **pages** -> Pages of the specific application, see [pages docs](/MasterLinux/Build_Ya_App/wiki/RESTful-API-Config-Pages "pages docs")
 - **tasks** -> Background tasks of the specific application, see ???
