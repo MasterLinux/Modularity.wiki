@@ -43,8 +43,8 @@ GET [base_url]/config/resources/?applications=0,3
 ...
 "resource": {
 	"text": {
-		"module_textKey": "textValue",
-		"module_anotherTextKey": "textValue"
+		"moduleName_textKey": "textValue",
+		"moduleName_anotherTextKey": "textValue"
 	}
 },
 ...
