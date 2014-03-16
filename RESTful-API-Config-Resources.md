@@ -46,6 +46,6 @@ GET [base_url]/config/resources/?applications=0,3
 		"moduleName_textKey": "textValue",
 		"moduleName_anotherTextKey": "textValue"
 	}
-},
+}
 ...
 ```
