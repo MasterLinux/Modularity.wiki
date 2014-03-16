@@ -24,10 +24,12 @@ Resource which contains all resources like texts of an application of a specific
 - **resource.resource** -> Object which contains all texts of the application, for example
 
 ```JSON
+...
 "resource": {
 	"text": {
 		"module_textKey": "textValue",
 		"module_anotherTextKey": "textValue"
 	}
 },
+...
 ```
