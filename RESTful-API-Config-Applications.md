@@ -18,10 +18,7 @@ see [Introduction#embed](/MasterLinux/Build_Ya_App/wiki/RESTful-API-Config-Intro
 		"name": {String},
 		"version": {String},
 		"author": {String},
-		"defaults": {
-			"fragment": {String},
-			"page": {String}
-		}, 
+		"startUri": {String}, 
 		"texts": {Object|null}, 	
 		"pages": {Object|null},
 		"tasks": {Object|null}, 
