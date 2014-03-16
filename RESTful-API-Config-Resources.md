@@ -1,20 +1,20 @@
 #Texts
 
 ##Response definition:
-	{
-		"meta": {Object},
-		"objects": [{
-			"id": {Number},
-			"isDefault": {Boolean},
-			"languageCode": {String},
-			"languageName": {String},
-			"texts": [{
-				"key": {String},
-				"value": {String}
-			}],		
-			"resourceUri": {String}
-		}]
-	} 
+```JSON
+{
+	"meta": {Object},
+	"objects": [{
+		"id": {Number},
+		"languageCode": {String},
+		"languageName": {String},
+		"resource": {
+			"text": {Map<String, String>}
+		},
+		"resourceUri": {String}
+	}]
+} 
+```
 
 ##Response description
 - **isDefault** -> Flag which indicates whether the text resource is the default 
