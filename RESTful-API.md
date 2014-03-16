@@ -8,7 +8,7 @@ This document contains each information about the API used in our framework. For
 [Pages](/MasterLinux/Build_Ya_App/wiki/RESTful-API-Config-Pages "Pages")<br/>
 [Fragments](/MasterLinux/Build_Ya_App/wiki/RESTful-API-Config-Fragments "Fragment")<br/>
 [Modules](/MasterLinux/Build_Ya_App/wiki/RESTful-API-Config-Modules "Modules")<br/>
-[Texts](/MasterLinux/Build_Ya_App/wiki/RESTful-API-Config-Texts "Texts")<br/>
+[Resources](/MasterLinux/Build_Ya_App/wiki/RESTful-API-Config-Resources "Resources")<br/>
 
 
 ##Modules
