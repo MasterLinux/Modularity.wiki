@@ -1,4 +1,5 @@
-#Texts
+#Resources
+Resource which contains all resources like texts of an application of a specific language.
 
 ##Response definition:
 ```JSON
@@ -17,7 +18,6 @@
 ```
 
 ##Response description
-- **isDefault** -> Flag which indicates whether the text resource is the default 
 - **languageCode** -> Language code of the texts, like "de" or "en"
 - **languageName** -> Language of the texts, like "Deutsch" or "English"
 - **resource** -> Object which contains all resources of the application of a specific language
