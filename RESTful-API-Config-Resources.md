@@ -1,6 +1,22 @@
 #Resources
 Resource which contains all resources like texts of an application of a specific language.
 
+###Request URL
+> GET [base_url]/config/resources/[id]/
+
+##Request parameter
+**applications**={Array[Number]}
+
+Filter parameter to get just the resources of specific applications, for example: 
+
+```
+GET [base_url]/config/resources/?applications=[application_id]
+
+//for example:
+GET [base_url]/config/resources/?applications=0
+GET [base_url]/config/resources/?applications=0,3
+```
+
 ##Response definition:
 ```JSON
 {
