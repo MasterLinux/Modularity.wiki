@@ -19,7 +19,7 @@ see [Introduction#embed](/MasterLinux/Build_Ya_App/wiki/RESTful-API-Config-Intro
 		"version": {String},
 		"author": {String},
 		"startUri": {String}, 
-		"defaultLanguage": {String},
+		"language": {String},
 		"resources": {Object|null}, 	
 		"pages": {Object|null},
 		"tasks": {Object|null}, 
@@ -33,7 +33,7 @@ see [Introduction#embed](/MasterLinux/Build_Ya_App/wiki/RESTful-API-Config-Intro
 - **version** -> Version number of the application
 - **author** -> Name of the application author
 - **startUri** -> Uri of the home page
-- **defaultLanguage** -> The language code of the default language
+- **language** -> The language code of the default language
 
 ####embedded fields
 - **resources** -> Texts and other resources used in the application, see [resources docs](/MasterLinux/Build_Ya_App/wiki/RESTful-API-Config-Resources "Resources")
