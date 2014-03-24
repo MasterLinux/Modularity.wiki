@@ -21,6 +21,7 @@ Check every months if exists newer version
 ### SASS
 * [Changelog](http://sass-lang.com/documentation/file.SASS_CHANGELOG.html) `sass -v`, `sudo gem update sass`
 * [Unreleased](https://github.com/nex3/sass/blob/master/doc-src/SASS_CHANGELOG.md#smaller-improvements)
+* 3.3.4 (21 March 2014)
 * 2014-03-14 - Sass 3.3.3 (Maptastic Maple)
 * 2014-03-11 - Sass 3.3.2 (Maptastic Maple)
 * 2014-03-10 - Sass 3.3.1 (Maptastic Maple)
