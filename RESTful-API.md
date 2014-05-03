@@ -3,7 +3,7 @@ This document contains each information about the API used in our framework. For
 
 ##Config
 [Introduction](/MasterLinux/Build_Ya_App/wiki/RESTful-API-Config-Introduction "Introduction")<br/>
-[Authentication (OAuth)](/MasterLinux/Build_Ya_App/wiki/RESTful-API-Config-Authentication "Authentication")<br/>
+[Authentication (Sessions)](/MasterLinux/Build_Ya_App/wiki/RESTful-API-Authentication-(Sessions) "Authentication")<br/>
 [Applications](/MasterLinux/Build_Ya_App/wiki/RESTful-API-Config-Applications "Applications")<br/>
 [Pages](/MasterLinux/Build_Ya_App/wiki/RESTful-API-Config-Pages "Pages")<br/>
 [Fragments](/MasterLinux/Build_Ya_App/wiki/RESTful-API-Config-Fragments "Fragment")<br/>
