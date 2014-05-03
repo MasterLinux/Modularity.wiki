@@ -3,9 +3,7 @@
 
 ### Programmer's guide
 * [How-to-create-a-module](How-to-create-a-module "How to create a module")
-* [Syntax](Syntax "Syntax")
-* [Versions-Control](Versions-Control "Versions-Control")
-* [UI-Elements](https://github.com/CoHyper/ui_elements)
 
-### Stuff
-[ToDo](/MasterLinux/Build_Ya_App/wiki/ToDo)
+
+
+
