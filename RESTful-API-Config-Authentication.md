@@ -6,14 +6,16 @@ To get a specific session
 > GET [base_url]/sessions/[id]/
 
 To create a new session
-> POST [base_url]/sessions
+> POST [base_url]/sessions/
 
 To delete a specific session
 > DELETE [base_url]/sessions/[id]/ 
 
 ##Request header
 **X-USER-NAME**=[user_name]
+
 **X-USER-PASSWORD**=[user_password]
+
 **X-APPLICATION-TOKEN**=[app_token]
 
 ##Response definition:
@@ -26,7 +28,7 @@ To delete a specific session
 		"expirationTime": {String},
 		"authToken": {String},
 		"userId": {Number}, 
-		"applicationId": {Number}
+		"applicationId": {Number},
 		"resourceUri": {String}
 	}]
 } 
