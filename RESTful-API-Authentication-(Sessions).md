@@ -24,11 +24,10 @@ To delete a specific session
 	"meta": {Object},
 	"objects": [{
 		"id": {Number},
+		"userId": {Number}, 
 		"lastLogin": {String},
 		"expirationTime": {String},
-		"authToken": {String},
-		"userId": {Number}, 
-		"applicationId": {Number},
+		"authToken": {String},		
 		"resourceUri": {String}
 	}]
 } 
@@ -38,5 +37,4 @@ To delete a specific session
 - **lastLogin** -> The date of the last login
 - **expirationTime** -> Time when the token expires
 - **authToken** -> Token required for each request to authenticate 
-- **userId** -> ID of the user
-- **applicationId** -> ID of the application
+- **userId** -> ID of the logged in user who owns the session
