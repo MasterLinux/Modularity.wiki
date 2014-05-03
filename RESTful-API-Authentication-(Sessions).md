@@ -12,11 +12,11 @@ To delete a specific session
 > DELETE [base_url]/sessions/[id]/ 
 
 ##Request header
-**X-USER-NAME**=[user_name]
+**X-USER-NAME**=[user_name]<br/>
+The name of the user to login
 
-**X-USER-PASSWORD**=[user_password]
-
-**X-APPLICATION-TOKEN**=[app_token]
+**X-USER-PASSWORD**=[user_password]<br/>
+The password of the user to login
 
 ##Response definition:
 ```JSON
