@@ -12,6 +12,9 @@ To delete a specific session
 > DELETE [base_url]/sessions/[id]/ 
 
 ##Request header
+**Accept**="application/json"
+Currently the only supported type is JSON
+
 **X-USER-NAME**=[user_name]<br/>
 The name of the user to login
 
