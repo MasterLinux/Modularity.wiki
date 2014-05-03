@@ -1,15 +1,13 @@
 #Sessions
-This resource gets a specific session, creates a new one or deletes it.
+This resource ist used to get a specific session by id, to create a new session or to delete a specific one.
 
+##GET & POST
 ###Request URL
 To get a specific session
 > GET [base_url]/sessions/[id]/
 
 To create a new session
-> POST [base_url]/sessions/
-
-To delete a specific session
-> DELETE [base_url]/sessions/[id]/ 
+> POST [base_url]/sessions/ 
 
 ##Request header
 **Accept**=[response_type]<br/>
@@ -21,6 +19,18 @@ The name of the user to login
 **X-USER-PASSWORD**=[user_password]<br/>
 The password of the user to login
 
+##DELETE
+###Request URL
+To delete a specific session
+> DELETE [base_url]/sessions/[id]/
+
+##Request header
+**Accept**=[response_type]<br/>
+Currently the only supported type is `"application/json"`
+
+**X-AUTH-TOKEN**=[auth_token]<br/>
+The authentication token of the session to delete
+
 ##Response definition:
 ```JSON
 {
@@ -30,7 +40,8 @@ The password of the user to login
 		"userId": {Number}, 
 		"lastLogin": {String},
 		"expirationTime": {String},
-		"authToken": {String},		
+		"authToken": {String},
+		"isExpired": {Boolean},		
 		"resourceUri": {String}
 	}]
 } 
@@ -41,3 +52,4 @@ The password of the user to login
 - **expirationTime** -> Time when the token expires
 - **authToken** -> Token required for each request to authenticate 
 - **userId** -> ID of the logged in user who owns the session
+- **isExpired** -> Flag which indicates whether the session is expired
