@@ -9,6 +9,3 @@
 
 ### Stuff
 [ToDo](/MasterLinux/Build_Ya_App/wiki/ToDo)
-
-
-[Company Data](/MasterLinux/Build_Ya_App/wiki/Company-Data)
