@@ -39,6 +39,10 @@ In addition each object in **objects** provides an ID and a resource URI.
 
 The **id** is a unique ID and the **resourceUri** is a unique uri of an object and can be used to get access to it. The uri is the full path to the resource whereby the id is part of a specific resource path.  
 
+##Default header
+**Accept**=[response_type]<br/>
+Currently the only supported type is `"application/json"`
+
 ##Default parameter for querying and filtering
 The following list of query parameter are available for each request and are useful to filter the result set of the response.
 
