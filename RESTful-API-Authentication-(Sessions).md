@@ -20,6 +20,9 @@ The name of the user to login
 The password of the user to login
 
 ###HTTP status codes
+**200** OK<br/>
+Occurs if everything is OK ;)
+
 **201** Created<br/>
 Occurs if a session is successfully created
 
@@ -29,6 +32,8 @@ Occurs if an error occured or a parameter is missing
 **401** Unauthorized<br/>
 Occurs if the authorization fails
 
+**404** Not found<br/>
+Occurs if the requested resource could not be found
 
 #DELETE
 ###Request URL
