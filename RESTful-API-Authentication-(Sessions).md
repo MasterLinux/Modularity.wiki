@@ -1,7 +1,7 @@
 #Sessions
 This resource ist used to get a specific session by id, to create a new session or to delete a specific one.
 
-##GET & POST
+#GET & POST
 ###Request URL
 To get each existing or a specific session
 > GET [base_url]/sessions/[id]/
@@ -9,7 +9,7 @@ To get each existing or a specific session
 To create a new session
 > POST [base_url]/sessions/ 
 
-##Request header
+###Request header
 **Accept**=[response_type]<br/>
 Currently the only supported type is `"application/json"`
 
@@ -19,19 +19,30 @@ The name of the user to login
 **X-USER-PASSWORD**=[user_password]<br/>
 The password of the user to login
 
-##DELETE
+###HTTP status codes
+**201** Created<br/>
+Occurs if a session is successfully created
+
+**400** Bad Request<br/>
+Occurs if an error occured or a parameter is missing
+
+**401** Unauthorized<br/>
+Occurs if the authorization failed
+
+
+#DELETE
 ###Request URL
 To delete a specific session
 > DELETE [base_url]/sessions/[id]/
 
-##Request header
+###Request header
 **Accept**=[response_type]<br/>
 Currently the only supported type is `"application/json"`
 
 **X-AUTH-TOKEN**=[auth_token]<br/>
 The authentication token of the session to delete
 
-##Response definition:
+#Response definition:
 ```JSON
 {
 	"meta": {Object},
@@ -47,7 +58,7 @@ The authentication token of the session to delete
 } 
 ```
 
-##Response description
+###Response description
 - **lastLogin** -> The date of the last login
 - **expirationTime** -> Time when the token expires
 - **authToken** -> Token required for each request to authenticate 
