@@ -47,6 +47,19 @@ Currently the only supported type is `"application/json"`
 **X-AUTH-TOKEN**=[auth_token]<br/>
 The authentication token of the session to delete
 
+###HTTP status codes
+**200** OK<br/>
+Occurs if session could be deleted
+
+**400** Bad Request<br/>
+Occurs if an error occured or a parameter is missing
+
+**401** Unauthorized<br/>
+Occurs if authorization has failed
+
+**404** Not found<br/>
+Occurs if the resource to delete could not be found
+
 #Response definition:
 ```JSON
 {
