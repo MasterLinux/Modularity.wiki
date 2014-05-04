@@ -1,7 +1,7 @@
 #Sessions
 This resource ist used to get a specific session by id, to create a new session or to delete a specific one.
 
-#GET & POST
+#Get & create sessions
 ###Request URL
 To get each existing or a specific session
 > GET [base_url]/sessions/[id]/
@@ -35,7 +35,7 @@ Occurs if authorization has failed
 **404** Not found<br/>
 Occurs if the requested resource could not be found
 
-#DELETE
+#Delete sessions
 ###Request URL
 To delete a specific session
 > DELETE [base_url]/sessions/[id]/
