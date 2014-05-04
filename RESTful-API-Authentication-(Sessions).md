@@ -30,7 +30,7 @@ Occurs if a session is successfully created
 Occurs if an error occured or a parameter is missing
 
 **401** Unauthorized<br/>
-Occurs if the authorization fails
+Occurs if authorization has failed
 
 **404** Not found<br/>
 Occurs if the requested resource could not be found
