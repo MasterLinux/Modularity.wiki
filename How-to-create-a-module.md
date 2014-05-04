@@ -40,32 +40,40 @@ There are two ways to implement a module. Whereas the usage of an annotated modu
 
 To mark a class as module the **@Module** annotation exists, which expects the version number of the module as first parameter with the following pattern `"{int}.{int}.{int}{a|b}?"` like `"1.3.37"` or `0.8.15b`. The optional *a* and *b* character at the end of the version stands for alpha and beta.
 
-	@Module("1.0.0")
+```dart
+@Module("1.0.0")
+```
 
 In addition the module annotation allows to set some information about the author.
 
-        @Module("1.0.0", 
-            author: "author name",
-            company: "company name", 
-            website: "http://www.example.com",
-            eMail: "example@mail.com") 
+```dart
+@Module("1.0.0", 
+	author: "author name",
+	company: "company name", 
+	website: "http://www.example.com",
+	eMail: "example@mail.com") 
+```
 
 In addition each module requires an init function which is marked by the **@OnInit** annotation.
 
-	@OnInit
+```dart
+@OnInit
+```
 
 So the minimal implementation of a module looks like the following example.
 
-	library myLib.module;
-        
-	@Module("1.0.0")
-	class ButtonModule {
-		
-		@OnInit
-		void initButton(ModuleContext context, InitEventArgs args) {
-			//initialize button
-		}	
-	}
+```dart
+library myLib.module;
+       
+@Module("1.0.0")
+class ButtonModule {
+	
+	@OnInit
+	void initButton(ModuleContext context, InitEventArgs args) {
+		//initialize button
+	}	
+}
+```
 
 //TODO add description of all annotations
 
