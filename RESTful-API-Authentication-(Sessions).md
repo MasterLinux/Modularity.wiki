@@ -27,7 +27,7 @@ Occurs if a session is successfully created
 Occurs if an error occured or a parameter is missing
 
 **401** Unauthorized<br/>
-Occurs if the authorization failed
+Occurs if the authorization fails
 
 
 #DELETE
