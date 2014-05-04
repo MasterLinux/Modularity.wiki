@@ -1,5 +1,5 @@
 ###User Stories
-Each product `feature` gets its `user story` and will be added into jira. The description of an user story is following a specific schema.
+Each product `feature` gets its `user story` and will be added as issue. The description of an user story is following a specific schema.
 
 ```
 {category}-{index}_{title_lowercase_and_with_underscores}: {user story title could be in german}
@@ -10,7 +10,7 @@ For example:
 AC-1_authorization: Als Kunde moechte ich ...
 ```
 
-**AC** is a shortcut for **A**ppsmatic **C**ore. The index **1** is a unique ID which will be increased for each category and user story separately. So the next AC index is 2.
+**AC** is a shortcut for `A`ppsmatic `C`ore. The index `1` is a unique ID which will be increased for each category and user story separately. So the next AC index is 2.
 
 Each User Story contains a description which describes the goal of it in simple words. In addition it contains a list of acceptance criteria (AC) describing all required requirements to close the story, like  
 
