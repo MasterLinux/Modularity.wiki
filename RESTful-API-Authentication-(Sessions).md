@@ -3,7 +3,7 @@ This resource ist used to get a specific session by id, to create a new session 
 
 ##GET & POST
 ###Request URL
-To get a specific session
+To get each existing or a specific session
 > GET [base_url]/sessions/[id]/
 
 To create a new session
