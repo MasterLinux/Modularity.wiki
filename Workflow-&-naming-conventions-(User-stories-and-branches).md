@@ -32,7 +32,7 @@ AC-1_authorization
 ```
 
 ###Commits
-We follow the `Do commit early and often` practice to avoid merge conflicts. In addition it makes it easier to understand what changes exactly when reviewing a pull request. So whenever an acceptance criteria is done you must commit your changes. If it is possible to commit earlier, than do it.
+We follow the `Do commit early and often` practice to avoid merge conflicts. In addition it makes it easier to understand what changes are done exactly when reviewing a pull request. So whenever an acceptance criteria is done you must commit your changes. If it is possible to commit earlier, than do it.
 
 Each commit needs a useful description like
 `Added functionality to check user authorization` 
