@@ -20,7 +20,7 @@ The password of the user to login
 
 ###HTTP status codes
 **200** OK<br/>
-Occurs if everything is OK ;)
+Occurs if a valid session could be got
 
 **201** Created<br/>
 Occurs if a session is successfully created
