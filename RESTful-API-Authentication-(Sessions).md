@@ -4,10 +4,10 @@ This resource ist used to get a specific session by id, to create a new session 
 #Get & create sessions
 ###Request URL
 To get the current session of a specific user
-> GET [base_url]/sessions
+> GET [base_url]/sessions/
 
 To create a new session
-> POST [base_url]/sessions
+> POST [base_url]/sessions/
 
 ###Request header
 **Accept**=[response_type]<br/>
