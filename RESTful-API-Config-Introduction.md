@@ -11,7 +11,7 @@ Each response consists of the **meta** object and the result array called **obje
 ```JSON
 	{
 		"meta": {
-			"httpStatusCode": {Number},
+			"httpStatusCode": {String},
 			"errorOccurred": {Boolean},
 			"offset": {Number}, 
 			"limit": {Number}, 
