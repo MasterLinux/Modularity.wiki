@@ -40,8 +40,7 @@ To delete a specific session
 > DELETE [base_url]/sessions/[id]/
 
 ###Request header
-**Accept**=[response_type]<br/>
-Currently the only supported type is `"application/json"`
+[Default header](RESTful-API-Config-Introduction#default-header)
 
 **X-AUTH-TOKEN**=[auth_token]<br/>
 The authentication token of the session to delete
