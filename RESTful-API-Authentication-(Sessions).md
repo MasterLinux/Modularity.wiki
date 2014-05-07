@@ -10,8 +10,7 @@ To create a new session
 > POST [base_url]/sessions/
 
 ###Request header
-**Accept**=[response_type]<br/>
-Currently the only supported type is `"application/json"`
+[Default header](RESTful-API-Config-Introduction#default-header)
 
 **X-USER-NAME**=[user_name]<br/>
 The name of the user to login
