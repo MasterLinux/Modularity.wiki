@@ -1,8 +1,8 @@
-To implement new Resources you have to keep a specific architecture. So as a simplified visualisation it looks like
+To implement new Resources you have to keep a specific architecture. Simplified it looks like
 
 `API <--> Service <--> DAO <--> DataSource`
 
-The API ist just the entry point of requests which defines the public interface.
+The API ist just the entry point for requests and provides the public interface.
 
 ```java
 @Path("/exampleResource")
