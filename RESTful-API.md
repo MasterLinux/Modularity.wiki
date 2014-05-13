@@ -1,6 +1,8 @@
 #API Specification
 This document contains each information about the API used in our framework. For more information how the framework works see ???
 
+[Architecture](/MasterLinux/Build_Ya_App/wiki/RESTful-API-Architecture "Architecture")<br/>
+
 ##Config
 [Introduction](/MasterLinux/Build_Ya_App/wiki/RESTful-API-Config-Introduction "Introduction")<br/>
 [Authentication (Sessions)](/MasterLinux/Build_Ya_App/wiki/RESTful-API-Authentication-(Sessions) "Authentication")<br/>
