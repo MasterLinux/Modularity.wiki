@@ -6,10 +6,10 @@ This document contains each information about the API used in our framework. For
 
 #Client development
 ##API
-[Introduction](RESTful-API-Config-Introduction "Introduction")<br/><br/>
+[Introduction](RESTful-API-Config-Introduction "Introduction")<br/>
 
 [Authentication (Sessions)](RESTful-API-Authentication-(Sessions) "Authentication")<br/>
-[Users](RESTful-Api-Users "Users")<br/><br/>
+[Users](RESTful-Api-Users "Users")<br/>
 
 [Applications](RESTful-API-Config-Applications "Applications")<br/>
 [Pages](RESTful-API-Config-Pages "Pages")<br/>
