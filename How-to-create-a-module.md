@@ -52,12 +52,14 @@ In addition the module annotation allows to set some information about the autho
 	company: "company name", 
 	website: "http://www.example.com",
 	eMail: "example@mail.com") 
+	<class_impl>
 ```
 
 In addition each module requires an init function which is marked by the **@OnInit** annotation.
 
 ```dart
 @OnInit
+<function_impl>
 ```
 
 So the minimal implementation of a module looks like the following example.
