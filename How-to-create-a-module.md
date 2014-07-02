@@ -81,18 +81,18 @@ class ButtonModule {
 * [Module](wiki/Module-Annotation-Module)
 
 ###Life cycle Annotations
-* [OnInit](wiki/Module-Annotation-OnInit)
-* [OnBeforeAdd](wiki/Module-Annotation-OnBeforeAdd)
-* [OnAdded](wiki/Module-Annotation-OnAdded)
-* [OnBeforeRemove](wiki/Module-Annotation-OnBeforeRemove)
-* [OnRemoved](wiki/Module-Annotation-OnRemoved)
-* [OnRequestCompleted](wiki/Module-Annotation-OnRequestCompleted)
+* [OnInit](Module-Annotation-OnInit)
+* [OnBeforeAdd](Module-Annotation-OnBeforeAdd)
+* [OnAdded](Module-Annotation-OnAdded)
+* [OnBeforeRemove](Module-Annotation-OnBeforeRemove)
+* [OnRemoved](Module-Annotation-OnRemoved)
+* [OnRequestCompleted](Module-Annotation-OnRequestCompleted)
 
 ###Helper Annotations
-* [Inject](wiki/Module-Annotation-Inject)
-* [ModuleContext](wiki/Module-Annotation-ModuleContext)
-* [Navigator](wiki/Module-Annotation-Navigator)
-* [NavigationParameter](wiki/Module-Annotation-NavigationParameter)
-* [TaskQueue](wiki/Module-Annotation-TaskQueue)
-* [RequestQueue](wiki/Module-Annotation-RequestQueue)
+* [Inject](Module-Annotation-Inject)
+* [ModuleContext](Module-Annotation-ModuleContext)
+* [Navigator](Module-Annotation-Navigator)
+* [NavigationParameter](Module-Annotation-NavigationParameter)
+* [TaskQueue](Module-Annotation-TaskQueue)
+* [RequestQueue](Module-Annotation-RequestQueue)
 
