@@ -6,3 +6,9 @@ The **@Inject** annotation is used to inject a specific framework module like th
 @Inject("Navigator")
 Navigator _navigator;
 ```
+
+Instead of using `@Inject` to inject the *Navigator* or other standard framework modules it is possible to use shortcut annotations provided by this framework, like 
+```dart
+@Navigator
+Navigator _navigator;
+```  
