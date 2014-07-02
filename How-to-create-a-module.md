@@ -11,14 +11,14 @@ The **onBeforeRemove** function is called whenever the user leaves the page and 
 
 At the end the **onRemoved** function is invoked when the module is completely destroyed and removed from DOM.    
 
-	-------------------------------------------------
-	| 1) onInit(ModuleContext c, InitEventArgs e)   |
-	-------------------------------------------------
-	                |
-	                V
+	--------------------------------
+	| 1) onInit(InitEventArgs e)   |
+	--------------------------------
+	        |
+	        V
 	--------------------
-	| 2) onBeforeAdd() |
-	--------------------
+	| 2) onBeforeAdd() |   --------------
+	--------------------                |
 	        |                           |
 	        V                           V
 	------------------        ---------------------------------------------------------  
@@ -72,7 +72,7 @@ library myLib.module;
 class ButtonModule {
 	
 	@OnInit
-	void initButton() {
+	void initButton(InitEventArgs args) {
 		//initialize button
 	}	
 }
