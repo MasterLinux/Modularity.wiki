@@ -42,6 +42,7 @@ To mark a class as module the **@Module** annotation exists, which expects the v
 
 ```dart
 @Module("1.0.0")
+<class_impl>
 ```
 
 In addition the module annotation allows to set some information about the author.
@@ -71,17 +72,27 @@ library myLib.module;
 class ButtonModule {
 	
 	@OnInit
-	void initButton(ModuleContext context, InitEventArgs args) {
+	void initButton() {
 		//initialize button
 	}	
 }
 ```
+##Annotations
+* [Module](wiki/Module-Annotation-Module)
 
-//TODO add description of all annotations
+###Life cycle Annotations
+* [OnInit](wiki/Module-Annotation-OnInit)
+* [OnBeforeAdd](wiki/Module-Annotation-OnBeforeAdd)
+* [OnAdded](wiki/Module-Annotation-OnAdded)
+* [OnBeforeRemove](wiki/Module-Annotation-OnBeforeRemove)
+* [OnRemoved](wiki/Module-Annotation-OnRemoved)
+* [OnRequestCompleted](wiki/Module-Annotation-OnRequestCompleted)
 
-##Module context
-* get page
-	* get navigation parameter
-	* get page info, like page title
-* used to communicate with other modules (Connect/Broadcast)
-* used to start requests? 
+###Helper Annotations
+* [Inject](wiki/Module-Annotation-Inject)
+* [ModuleContext](wiki/Module-Annotation-ModuleContext)
+* [Navigator](wiki/Module-Annotation-Navigator)
+* [NavigationParameter](wiki/Module-Annotation-NavigationParameter)
+* [TaskQueue](wiki/Module-Annotation-TaskQueue)
+* [RequestQueue](wiki/Module-Annotation-RequestQueue)
+
