@@ -7,7 +7,7 @@
 To bind a property the `#bind` placeholder is used and as first argument the name of the property to bind. 
 
 ```html
-<div data-mod="{{#bind title}}"></div>
+<div>Address: <span data-mod="{{#bind title}}"></span></div>
 ```
 
 As you can see the `@TemplateProperty` is used to declare a class member as template property. It updates the template automatically whenever the value is changed.
@@ -17,11 +17,11 @@ As you can see the `@TemplateProperty` is used to declare a class member as temp
 class TestModule {
 
   @TemplateProperty(name: "title")
-  Property<String> address = "Initial title";
+  Property<String> address = "Initial address";
 
   void updateTitle() {
     //updates the template automatically
-    address = "New title"
+    address = "New address"
   }
 }
 ```
