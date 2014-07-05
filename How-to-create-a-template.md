@@ -17,11 +17,11 @@ As you can see the `@TemplateProperty` is used to declare a class member as temp
 class TestModule {
 
   @TemplateProperty(name: "title")
-  Property<String> name = "Initial title";
+  Property<String> address = "Initial title";
 
   void updateTitle() {
     //updates the template automatically
-    name = "New title"
+    address = "New title"
   }
 }
 ```
