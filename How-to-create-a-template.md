@@ -21,7 +21,7 @@ class TestModule {
 
   void updateTitle() {
     //updates the template automatically
-    address << "New address"
+    address.value = "New address"
   }
 }
 ```
