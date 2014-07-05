@@ -1,28 +1,27 @@
-
 ##One way binding
-```
+```html
 <div data-mod="{{#set title}}"></div>
 ```
 
 ##Two way binding
-```
+```html
 <div data-mod="{{#bind title}}"></div>
 ```
 
 ##Event binding
-```
+```html
 <div data-mod="{{#event:click showDialog}}">Click me!</div>
 ```
 
 ##Loops
-```
+```html
 <ul data-mod="{{#each item #in items}}">
 	<li data-mod={{#set item.title}}></li>
 </ul>
 ```
 
 ##Conditions
-```
+```html
 <div data-mod="{{#if isVisible}}">
 	<div data-mod={{#set title}}></div>
 </div>
