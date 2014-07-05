@@ -9,6 +9,7 @@
 ```
 
 ```dart
+@Module("1.0.0")
 class TestModule {
   Property<String> title = "Initial title";
 
