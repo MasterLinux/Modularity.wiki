@@ -16,13 +16,13 @@
 ##Loops
 ```html
 <ul data-mod="{{#each item #in items}}">
-	<li data-mod={{#set item.title}}></li>
+	<li data-mod="{{#set item.title}}"></li>
 </ul>
 ```
 
 ##Conditions
 ```html
 <div data-mod="{{#if isVisible}}">
-	<div data-mod={{#set title}}></div>
+	<div data-mod="{{#set title}}"></div>
 </div>
 ```
