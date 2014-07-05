@@ -31,6 +31,16 @@ class TestModule {
 <div data-mod="{{#event:click showDialog}}">Click me!</div>
 ```
 
+```dart
+@Module("1.0.0")
+class TestModule {
+
+  @EventHandler(name: "showDialog")
+  void showInfoDialog() {
+    //open dialog
+  }
+}
+```
 ##Loops
 ```html
 <ul data-mod="{{#each item #in items}}">
