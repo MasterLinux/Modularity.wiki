@@ -90,6 +90,7 @@ class ButtonModule {
 
 ###Helper Annotations
 * [Inject](Module-Annotation-Inject)
+* [TemplateProperty](Module-Annotation-TemplateProperty)
 * [ModuleContext](Module-Annotation-ModuleContext)
 * [Navigator](Module-Annotation-Navigator)
 * [NavigationParameter](Module-Annotation-NavigationParameter)
