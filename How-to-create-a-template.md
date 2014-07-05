@@ -4,20 +4,24 @@
 ```
 
 ##Two way binding
+To bind a property the `#bind` placeholder is used and as first argument the name of the property to bind. 
+
 ```html
 <div data-mod="{{#bind title}}"></div>
 ```
+
+As you can see the `@TemplateProperty` is used to declare a class member as template property. It updates the template automatically whenever the value is changed.
 
 ```dart
 @Module("1.0.0")
 class TestModule {
 
-  @TemplateProperty
-  Property<String> title = "Initial title";
+  @TemplateProperty("title")
+  Property<String> name = "Initial title";
 
   void updateTitle() {
     //updates the template automatically
-    title = "New title"
+    name = "New title"
   }
 }
 ```
