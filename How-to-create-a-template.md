@@ -11,7 +11,8 @@
 ```dart
 @Module("1.0.0")
 class TestModule {
-  @Property
+
+  @TemplateProperty
   Property<String> title = "Initial title";
 
   void updateTitle() {
