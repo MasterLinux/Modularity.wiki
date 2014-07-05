@@ -17,7 +17,7 @@ As you can see the `@TemplateProperty` is used to declare a class member as temp
 class TestModule {
 
   @TemplateProperty(name: "title")
-  Property<String> address = "Initial address";
+  Property<String> address = new Property<String>.withValue("Initial address");
 
   void updateTitle() {
     //updates the template automatically
