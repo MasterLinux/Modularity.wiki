@@ -8,6 +8,17 @@
 <div data-mod="{{#bind title}}"></div>
 ```
 
+```dart
+class TestModule {
+  Property<String> title = "Initial title";
+
+  void updateTitle() {
+    //updates the template automatically
+    title = "New title"
+  }
+}
+```
+
 ##Event binding
 ```html
 <div data-mod="{{#event:click showDialog}}">Click me!</div>
