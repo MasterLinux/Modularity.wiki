@@ -34,7 +34,7 @@ class TestModule {
 ##Loops
 ```html
 <ul data-mod="{{#each item #in items}}">
-	<li data-mod="{{#set item.title}}"></li>
+  <li data-mod="{{#set item.title}}"></li>
 </ul>
 ```
 
@@ -42,4 +42,13 @@ class TestModule {
 ```html
 <div data-mod="{{#if hasTitle #set title}}"></div>
 <div data-mod="{{#else}}">No title</div>
+```
+
+```html
+<div data-mod="{{#switch titleType}}">
+  <div data-mod="{{#case TYPE_TITLE #set title}}"></div>
+  <div data-mod="{{#case TYPE_SUBTITLE #set subtitle}}"></div>
+  <div data-mod="{{#default}}">No title</div>
+</div>
+
 ```
