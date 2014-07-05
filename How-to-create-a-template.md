@@ -40,10 +40,6 @@ class TestModule {
 
 ##Conditions
 ```html
-<div data-mod="{{#if hasTitle}}">
-	<div data-mod="{{#set title}}"></div>
-</div>
-<div data-mod="{{#else}}">
-	<div>No title</div>
-</div>
+<div data-mod="{{#if hasTitle #set title}}"></div>
+<div data-mod="{{#else}}">No title</div>
 ```
