@@ -39,7 +39,7 @@
 		"languageName": "Englisch",
 		"resource": {
 			"text": {
-				"contactFormTitle": "Contact"
+				"contactFormTitle": "Contact",
 				"contactFormIntro": "Contact us...",
 			}
 		}
