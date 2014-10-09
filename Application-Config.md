@@ -8,7 +8,7 @@
 	"pages": [{
 		"uri": "home",
 		"title": "$homeTitle",      
-		"fragments": {Object|null}
+		"fragments": []
 	},{
 		"uri": "contact",
 		"title": "$contactFormTitle",      
