@@ -12,6 +12,18 @@ So you can easily define different page layouts.
 </vertical>
 ```
 
+Which renders to:
+
+```html
+<div id="page_0" class="page vertical">
+  <div id="header_0"/>
+  <div class="horizontal">
+    <div id="navigation_0"/>
+    <div id="content_0"/>
+  </div>
+</div>
+```
+
 In addition each child (fragment) has its own name which must be unique in its template. In our example we have three children named *header*, *navigation* and *content*. 
 
 #Attributes
