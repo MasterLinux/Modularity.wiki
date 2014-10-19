@@ -16,9 +16,9 @@ In addition each child has its own name which must be unique in its template. In
 
 ```xml
 <vertical>
-  <header weight="20px"/>
+  <header height="20px"/>
   <horizontal>
-    <navigation weight="20%" />
+    <navigation weight="20" />
     <content/>
   </horizontal>
 </vertical>
