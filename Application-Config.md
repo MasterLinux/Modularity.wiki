@@ -14,6 +14,7 @@
 		"title": "$contactFormTitle",      
 		"fragments": [{
 			"title": "$contactFormFragmentTitle",
+			"orientation": "vertical|horizontal",
 			"parent": "???",
 			"modules": [{
 				"lib": "de.lang.palmeras", 
