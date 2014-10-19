@@ -4,7 +4,7 @@ So you can easily define different page layouts.
 
 ```xml
 <vertical>
-  <header/>
+  <header/> <!-- represents a fragment called header -->
   <horizontal>
     <navigation/>
     <content/>
@@ -21,7 +21,7 @@ More over the `orientation` attribute can be used to define the orientation of e
 
 ```xml
 <vertical>
-  <header height="20px" orientation="horizontal"/> <!-- represents a fragment called header -->
+  <header height="20px" orientation="horizontal"/>
   <horizontal>
     <navigation weight="20"/>
     <content/>
