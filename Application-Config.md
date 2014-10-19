@@ -7,15 +7,15 @@
 	"language": "de",
 	"pages": [{
 		"uri": "home",
-		"title": "$homeTitle",      
+		"title": "<resource_key>",      
 		"fragments": []
 	},{
 		"uri": "contact",
 		"title": "$contactFormTitle",      
 		"fragments": [{
-			"title": "$contactFormFragmentTitle",
+			"title": "<resource_key>", /* key of the text resource to use as title */
 			"orientation": "vertical|horizontal",
-			"parent": "???",
+			"parent": "<template_part_name>", /* name or id of the page template div */
 			"modules": [{
 				"lib": "de.lang.palmeras", 
 				"name": "ContactForm",
