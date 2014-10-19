@@ -1,4 +1,4 @@
-A page template supports two XML tags the `vertical`and the `horizontal` tag which can be used to define the orientation of all containing children.
+A page template supports two XML tags the `vertical`and the `horizontal` tag which can be used to define the orientation of all containing children (fragments).
 
 So you can easily define different page layouts.
 
@@ -12,13 +12,18 @@ So you can easily define different page layouts.
 </vertical>
 ```
 
-In addition each child has its own name which must be unique in its template. In our example we have three children named *header*, *navigation* and *content*. 
+In addition each child (fragment) has its own name which must be unique in its template. In our example we have three children named *header*, *navigation* and *content*. 
+
+#Attributes
+There are some reserved keywords which can be used to configure fragments. So the size of a fragment can be defined by using `height`, `width` or `weight`. The height and width attribute is used to set the size in `px` the weight attribute can be used to define a size in `%`. If a fragment is placed inside a vertical tag weight defines the height, if it is placed inside a horizontal tag it defines the width.
+
+More over the `orientation` attribute can be used to define the orientation of each module contained in this fragment. It allows the following values `vertical` and `horizontal`. The default orientation is vertical.
 
 ```xml
 <vertical>
-  <header height="20px"/>
+  <header height="20px" orientation="horizontal"/> <!-- represents a fragment called header -->
   <horizontal>
-    <navigation weight="20" />
+    <navigation weight="20"/>
     <content/>
   </horizontal>
 </vertical>
