@@ -3,6 +3,7 @@ A page template supports two XML tags the `vertical`and the `horizontal` tag whi
 So you can easily define different page layouts.
 
 ```xml
+<?xml version="1.0"?>
 <vertical>
   <header/> <!-- represents a fragment called header -->
   <horizontal>
