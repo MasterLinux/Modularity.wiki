@@ -23,8 +23,7 @@ GET [base_url]/fragments/?pages=0,3
 	"meta": {Object},
 	"objects": [{
 		"id": {Number},
-		"title": {String|null},
-		"parent": {String},
+		"parentId": {String},
 		"modules": {Object|null},
 		"resourceUri": {String}
 	}]
@@ -32,8 +31,7 @@ GET [base_url]/fragments/?pages=0,3
 ```
 
 ##Response description
-- **title** -> An optional title which can be used for a navigation-bar inside a fragment
-- **parent** -> The ID of the parent node (TODO: is there another solution?)
+- **parentId** -> The ID of the parent node (TODO: is there another solution?)
 
 ####embedded fields
 - **modules** -> Modules of a specific fragment, see [modules docs](/MasterLinux/Build_Ya_App/wiki/RESTful-API-Config-Modules "modules docs")
