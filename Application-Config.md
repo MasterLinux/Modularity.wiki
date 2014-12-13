@@ -13,9 +13,7 @@
 		"uri": "contact",
 		"title": "$contactFormTitle",      
 		"fragments": [{
-			"title": "<resource_key>", /* key of the text resource to use as title */
-			"orientation": "vertical|horizontal",
-			"parent": "<template_part_name>", /* name or id of the page template div */
+			"parentId": "<template_part_id>", /* id of a specific page template node */
 			"modules": [{
 				"lib": "de.lang.palmeras", 
 				"name": "ContactForm",
