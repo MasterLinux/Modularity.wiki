@@ -25,6 +25,7 @@ GET [base_url]/modules/?fragments=0,3
 		"id": {Number},
 		"lib": {String}, //TODO rename?
 		"name": {String},
+		"template": {String},
 		"config": {Object},
 		"resourceUri": {String}
 	}]
@@ -35,3 +36,4 @@ GET [base_url]/modules/?fragments=0,3
 - **lib** -> Library of the module
 - **name** -> Name of the module 
 - **config** -> The config of the specific module, for more details see the specific module docs
+- **template** -> The name of the module template
