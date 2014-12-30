@@ -36,4 +36,4 @@ GET [base_url]/modules/?fragments=0,3
 - **lib** -> Library of the module
 - **name** -> Name of the module 
 - **config** -> The config of the specific module, for more details see the specific module docs
-- **template** -> The name of the module template
+- **template** -> The template of the module, see ??? 
