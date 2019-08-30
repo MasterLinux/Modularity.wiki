@@ -1,4 +1,4 @@
-###User Stories
+###User Stories  
 Each product `feature` gets its `user story` and will be added as issue. The description of an user story is following a specific schema.
 
 ```
